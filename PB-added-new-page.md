@@ -1,1 +1,1 @@
-This is a test :)
+[Link test](https://github.com/FloHofmann/open_science_workshop/wiki/Soners-Wiki) This is a test :)
